@@ -132,18 +132,30 @@ export function AboutPage() {
             />
           </div>
           <div className="lg:col-span-8">
-            <p className="text-sm font-medium text-blue-700">Atendimento consultivo</p>
+            <p className="text-sm font-medium text-blue-700">Liderança</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-slate-950">
-              Acompanhamento próximo do diagnóstico à operação.
+              Eduardo Castor
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-600 max-w-2xl">
-              Na Beaver, cada cliente conversa diretamente com quem entende de tecnologia e gestão.
-              Conduzimos o entendimento do negócio, a escolha da plataforma mais adequada, a
-              implantação e a capacitação da equipe com foco em clareza e resultado.
+            <p className="mt-1.5 text-base font-semibold text-slate-800">
+              Fundador e Diretor de Tecnologia da Beaver Soluções em Tecnologia.
             </p>
-            <p className="mt-4 text-sm font-semibold text-slate-900">
-              Cadu · Beaver Soluções em Tecnologia
-            </p>
+            <div className="mt-4 space-y-4 text-base leading-relaxed text-slate-600 max-w-2xl">
+              <p>
+                Profissional de Tecnologia da Informação com mais de 30 anos de experiência, graduado
+                em Banco de Dados, com sólida atuação em gestão de TI, desenvolvimento de sistemas,
+                consultoria tecnológica e transformação digital.
+              </p>
+              <p>
+                Possui experiência em bancos de dados, automação de processos, desenvolvimento de
+                soluções empresariais, Excel, Power Query, Power BI e criação de dashboards e
+                ferramentas de apoio à gestão.
+              </p>
+              <p>
+                À frente da Beaver Soluções em Tecnologia, trabalha no desenvolvimento e na
+                implantação de soluções que conectam tecnologia e negócios, ajudando empresas a
+                otimizar processos, melhorar sua gestão e alcançar melhores resultados.
+              </p>
+            </div>
             <div className="mt-6">
               <AppLink
                 to="/contato?assunto=consultoria-ti&origem=sobre-lideranca"

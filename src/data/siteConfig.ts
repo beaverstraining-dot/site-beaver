@@ -39,7 +39,7 @@ export const SITE_MEDIA = {
   },
   leaderCadu: {
     src: '/assets/aistudio/Cadu_ae1b6af9.png',
-    alt: 'Cadu, da Beaver Soluções em Tecnologia, em atendimento consultivo',
+    alt: 'Eduardo Castor, Fundador e Diretor de Tecnologia da Beaver Soluções em Tecnologia',
   },
   consultingTraining: {
     src: '/assets/aistudio/Gemini_Generated_Image_7cgx7l7cgx7l7cgx_71dc696a.png',

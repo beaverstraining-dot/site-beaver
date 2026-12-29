@@ -57,8 +57,9 @@ export function ContactPage() {
                 />
                 <div>
                   <h2 className="text-lg font-bold text-slate-950">Atendimento direto</h2>
-                  <p className="text-sm text-slate-600 mt-0.5">
-                    Cadu · Beaver Soluções em Tecnologia
+                  <p className="text-sm font-medium text-slate-800 mt-0.5">Eduardo Castor</p>
+                  <p className="text-xs text-slate-600 mt-0.5">
+                    Fundador e Diretor de Tecnologia da Beaver Soluções em Tecnologia
                   </p>
                 </div>
               </div>
