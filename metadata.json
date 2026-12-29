@@ -1,0 +1,6 @@
+{
+  "name": "Beaver Soluções em Tecnologia",
+  "description": "Site institucional da Beaver Soluções em Tecnologia: ERP Beaver, automação comercial CPlug, plataforma NexClin, consultoria em TI, BI, desenvolvimento e treinamentos corporativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
